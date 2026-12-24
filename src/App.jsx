@@ -790,7 +790,7 @@ export default function App() {
       <FlowerRainFront active={flowersActive} />
 
       {/* Subtle footer credit */}
-      <footer className="brand-footer">Design by K &amp; D Designs</footer>
+      <footer className="brand-footer">All rights reserved Ravindu Egodawatte Photography</footer>
     </main>
   );
 }
