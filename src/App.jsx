@@ -423,7 +423,7 @@ export default function App() {
   );
 
   const handleDownloadCard = useCallback(async () => {
-    const fileName = 'S-and-M-Wedding-Thank-You-Card.jpeg';
+    const fileName = 'Wedding-Thank-You-Card.jpeg';
     try {
       const response = await fetch(cardImageSrc);
       if (!response.ok) throw new Error('Fetch failed');
